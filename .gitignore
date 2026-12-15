@@ -1,0 +1,7 @@
+outputs/
+results/
+renders/
+third_party/
+*.pt
+*.pem
+__pycache__/

@@ -1,0 +1,5 @@
+numpy
+pyyaml
+pytest
+# GPU 서버 전용: scripts/setup_gpu_server.sh 가 설치
+# torch==2.1.2 torchvision==0.16.2 pytorch3d==0.7.5 ultralytics
